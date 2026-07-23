@@ -3,16 +3,16 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <!-- Tu Verificación de Google Original -->
-    <meta name="google-site-verification" content="w0xEtssuY3WQ9MgChgIJXyVN-SCCOSeC-WajvO42-9I" />
+    <!-- Tu Verificación de Google Nueva y Validada (Sincronizada) -->
+    <meta name="google-site-verification" content="fbRVElnUyEZ1UgZrTWyYI4riVTS-9eCUwh-Ug3syr3s" />
     
     <!-- Parámetros de Búsqueda Mundiales (SEO Avanzado) -->
     <title>Midjourney Prompt Generator Free - Best AI Prompt Builder</title>
     <meta name="description" content="Create perfect visual text prompts for Midjourney V6 and ChatGPT instantly. Free online builder tool to improve your AI art and cinematic images.">
     <meta name="keywords" content="midjourney prompt generator, free prompt builder, ai art generator text, photorealistic midjourney prompt, chatgpt image prompt tool, promptmaker">
-    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <meta name="robots" content="index, follow">
     
-    <!-- Enlace al mapa del sitio para los robots de búsqueda de Google -->
+    <!-- Enlace al mapa del sitio para la indexación automática de Google -->
     <link rel="sitemap" type="application/xml" title="Sitemap" href="/saas-prompt-generator/sitemap.xml" />
     
     <style>
@@ -27,22 +27,38 @@
         .copy-btn { position: absolute; right: 10px; top: 10px; background: #475569; border: none; color: white; border-radius: 4px; padding: 6px 12px; cursor: pointer; font-size: 0.8rem; }
         #output { font-family: monospace; color: #a5b4fc; word-break: break-word; margin: 0; padding-top: 20px; }
         
-        /* Contenedores escudo fijos resguardados contra colapsos */
-        .ad-shield-wrapper { margin: 20px 0; display: flex; align-items: center; justify-content: center; overflow: hidden; background: #222e3f !important; border: 1px dashed #475569; border-radius: 8px; }
+        /* CORRECCIÓN DE INFRAESTRUCTURA: Forzamos el color gris exacto para que nunca colapse a transparente */
+        .ad-shield-wrapper { 
+            margin: 20px 0; 
+            display: flex; 
+            align-items: center; 
+            justify-content: center; 
+            overflow: hidden; 
+            background: #222e3f !important; /* Gris rígido indestructible */
+            border: 1px dashed #475569; 
+            border-radius: 8px; 
+        }
         .size-top-banner { width: 320px; height: 50px; min-height: 50px; }
         .size-bottom-banner { width: 300px; height: 250px; min-height: 250px; }
     </style>
 </head>
 <body>
-    <!-- ANUNCIO SUPERIOR CON ESCUDO (320X50 COLA AISLADA) -->
+    <!-- ANUNCIO SUPERIOR CON ESCUDO GRIS (320X50 ACTIVE) -->
     <div class="ad-shield-wrapper size-top-banner">
-        <div id="ad-slot-top-gh-indexed"></div>
+        <div id="ad-slot-top-final-clean"></div>
         <script type="text/javascript">
             (function() {
-                window.atOptions = { 'key' : '71be2ea9224fc5bb7f1d1b9b0b027103', 'format' : 'iframe', 'height' : 50, 'width' : 320, 'params' : {} };
+                window.atOptions = {
+                    'key' : '71be2ea9224fc5bb7f1d1b9b0b027103',
+                    'format' : 'iframe',
+                    'height' : 50,
+                    'width' : 320,
+                    'params' : {}
+                };
                 var s = document.createElement('script');
-                s.type = 'text/javascript'; s.src = 'https://highperformanceformat.com';
-                document.getElementById('ad-slot-top-gh-indexed').appendChild(s);
+                s.type = 'text/javascript';
+                s.src = 'https://highperformanceformat.com';
+                document.getElementById('ad-slot-top-final-clean').appendChild(s);
             })();
         </script>
     </div>
@@ -72,16 +88,23 @@
         </div>
     </div>
 
-    <!-- ANUNCIO INFERIOR CON ESCUDO (300X250 COLA AISLADA) -->
+    <!-- ANUNCIO INFERIOR CON ESCUDO GRIS (300X250 ACTIVE) -->
     <div class="ad-shield-wrapper size-bottom-banner">
-        <div id="ad-slot-bottom-gh-indexed"></div>
+        <div id="ad-slot-bottom-final-clean"></div>
         <script type="text/javascript">
             setTimeout(function() {
-                window.atOptions = { 'key' : 'f4a0359b5dec441496ff2dade2ad23e3', 'format' : 'iframe', 'height' : 250, 'width' : 300, 'params' : {} };
+                window.atOptions = {
+                    'key' : 'f4a0359b5dec441496ff2dade2ad23e3',
+                    'format' : 'iframe',
+                    'height' : 250,
+                    'width' : 300,
+                    'params' : {}
+                };
                 var s = document.createElement('script');
-                s.type = 'text/javascript'; s.src = 'https://highperformanceformat.com';
-                document.getElementById('ad-slot-bottom-gh-indexed').appendChild(s);
-            }, 400); // El retraso asíncrono protege los canales de memoria en hilos concurrentes
+                s.type = 'text/javascript';
+                s.src = 'https://highperformanceformat.com';
+                document.getElementById('ad-slot-bottom-final-clean').appendChild(s);
+            }, 400); // Mantiene aislada la cola de memoria global asíncrona
         </script>
     </div>
 
@@ -96,7 +119,12 @@
             const promptFinal = `${idea}, ${style}, ${lighting} ${ratio} --v 6.0`;
             document.getElementById('output').innerText = promptFinal;
         }
-        function copyPrompt() { navigator.clipboard.writeText(document.getElementById('output').innerText).then(() => alert("¡Prompt copiado!")); }
+
+        function copyPrompt() {
+            const text = document.getElementById('output').innerText;
+            if (text === "El prompt optimizado aparecerá aquí..." || text === "") return;
+            navigator.clipboard.writeText(text).then(() => alert("¡Prompt copiado!"));
+        }
     </script>
 </body>
 </html>
