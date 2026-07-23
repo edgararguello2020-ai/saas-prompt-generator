@@ -3,13 +3,17 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Tu Verificación de Google Original -->
     <meta name="google-site-verification" content="fbRVElnUyEZ1UgZrTWyYI4riVTS-9eCUwh-Ug3syr3s" />
     
-    <!-- Parámetros de Búsqueda Mundiales (SEO) Saneados -->
+    <!-- Parámetros de Búsqueda Mundiales (SEO Avanzado) -->
     <title>Midjourney Prompt Generator Free - Best AI Prompt Builder</title>
     <meta name="description" content="Create perfect visual text prompts for Midjourney V6 and ChatGPT instantly. Free online builder tool to improve your AI art and cinematic images.">
     <meta name="keywords" content="midjourney prompt generator, free prompt builder, ai art generator text, photorealistic midjourney prompt, chatgpt image prompt tool, promptmaker">
-    <meta name="robots" content="index, follow">
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    
+    <!-- Enlace al mapa del sitio para los robots de búsqueda de Google -->
+    <link rel="sitemap" type="application/xml" title="Sitemap" href="/saas-prompt-generator/sitemap.xml" />
     
     <style>
         :root { --primary: #6366f1; --bg: #0f172a; --card: #1e293b; --text: #f8fafc; }
@@ -23,29 +27,22 @@
         .copy-btn { position: absolute; right: 10px; top: 10px; background: #475569; border: none; color: white; border-radius: 4px; padding: 6px 12px; cursor: pointer; font-size: 0.8rem; }
         #output { font-family: monospace; color: #a5b4fc; word-break: break-word; margin: 0; padding-top: 20px; }
         
-        /* ESCUDOS INMUNE: Bloques rígidos con fondo garantizado a nivel de renderizado */
+        /* Contenedores escudo fijos resguardados contra colapsos */
         .ad-shield-wrapper { margin: 20px 0; display: flex; align-items: center; justify-content: center; overflow: hidden; background: #222e3f !important; border: 1px dashed #475569; border-radius: 8px; }
         .size-top-banner { width: 320px; height: 50px; min-height: 50px; }
         .size-bottom-banner { width: 300px; height: 250px; min-height: 250px; }
     </style>
 </head>
 <body>
-    <!-- ANUNCIO SUPERIOR CON ESCUDO (320X50 ACTIVE) -->
+    <!-- ANUNCIO SUPERIOR CON ESCUDO (320X50 COLA AISLADA) -->
     <div class="ad-shield-wrapper size-top-banner">
-        <div id="ad-slot-top-gh-clean"></div>
+        <div id="ad-slot-top-gh-indexed"></div>
         <script type="text/javascript">
             (function() {
-                window.atOptions = {
-                    'key' : '71be2ea9224fc5bb7f1d1b9b0b027103',
-                    'format' : 'iframe',
-                    'height' : 50,
-                    'width' : 320,
-                    'params' : {}
-                };
+                window.atOptions = { 'key' : '71be2ea9224fc5bb7f1d1b9b0b027103', 'format' : 'iframe', 'height' : 50, 'width' : 320, 'params' : {} };
                 var s = document.createElement('script');
-                s.type = 'text/javascript';
-                s.src = 'https://highperformanceformat.com';
-                document.getElementById('ad-slot-top-gh-clean').appendChild(s);
+                s.type = 'text/javascript'; s.src = 'https://highperformanceformat.com';
+                document.getElementById('ad-slot-top-gh-indexed').appendChild(s);
             })();
         </script>
     </div>
@@ -75,46 +72,31 @@
         </div>
     </div>
 
-    <!-- ANUNCIO INFERIOR CON ESCUDO Y RETRASO DE PROCESO (300X250 ACTIVE) -->
+    <!-- ANUNCIO INFERIOR CON ESCUDO (300X250 COLA AISLADA) -->
     <div class="ad-shield-wrapper size-bottom-banner">
-        <div id="ad-slot-bottom-gh-clean"></div>
+        <div id="ad-slot-bottom-gh-indexed"></div>
         <script type="text/javascript">
             setTimeout(function() {
-                window.atOptions = {
-                    'key' : 'f4a0359b5dec441496ff2dade2ad23e3',
-                    'format' : 'iframe',
-                    'height' : 250,
-                    'width' : 300,
-                    'params' : {}
-                };
+                window.atOptions = { 'key' : 'f4a0359b5dec441496ff2dade2ad23e3', 'format' : 'iframe', 'height' : 250, 'width' : 300, 'params' : {} };
                 var s = document.createElement('script');
-                s.type = 'text/javascript';
-                s.src = 'https://highperformanceformat.com';
-                document.getElementById('ad-slot-bottom-gh-clean').appendChild(s);
-            }, 400); // Evita la colisión síncrona en el hilo principal
+                s.type = 'text/javascript'; s.src = 'https://highperformanceformat.com';
+                document.getElementById('ad-slot-bottom-gh-indexed').appendChild(s);
+            }, 400); // El retraso asíncrono protege los canales de memoria en hilos concurrentes
         </script>
     </div>
 
     <script>
         function generatePrompt() {
-            try {
-                const ideaInput = document.getElementById('idea').value.trim();
-                const cleanIdea = ideaInput.replace(/[\r\n]+/g, " ").replace(/["']/g, "");
-                const idea = cleanIdea || "A magnificent cosmic landscape";
-                const style = document.getElementById('style').value;
-                const lighting = document.getElementById('lighting').value;
-                const ratio = document.getElementById('ratio').value;
-                
-                const promptFinal = `${idea}, ${style}, ${lighting} ${ratio} --v 6.0`;
-                document.getElementById('output').innerText = promptFinal;
-            } catch(err) { console.error("Error lógico:", err); }
+            const ideaInput = document.getElementById('idea').value.trim();
+            const cleanIdea = ideaInput.replace(/[\r\n]+/g, " ").replace(/["']/g, "");
+            const idea = cleanIdea || "A magnificent cosmic landscape";
+            const style = document.getElementById('style').value;
+            const lighting = document.getElementById('lighting').value;
+            const ratio = document.getElementById('ratio').value;
+            const promptFinal = `${idea}, ${style}, ${lighting} ${ratio} --v 6.0`;
+            document.getElementById('output').innerText = promptFinal;
         }
-
-        function copyPrompt() {
-            const text = document.getElementById('output').innerText;
-            if (text === "El prompt optimizado aparecerá aquí..." || text === "") return;
-            navigator.clipboard.writeText(text).then(() => alert("¡Prompt copiado!"));
-        }
+        function copyPrompt() { navigator.clipboard.writeText(document.getElementById('output').innerText).then(() => alert("¡Prompt copiado!")); }
     </script>
 </body>
 </html>
